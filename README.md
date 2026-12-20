@@ -37,4 +37,4 @@
 - Изучаю Go-backend: REST API, PostgreSQL, конкурентность (goroutines, каналы), Docker
 
 ### 📫 Связь
-Telegram: [@ВАШ_НИК](https://t.me/pron1ndi) · Email: pronind757@gmail.com
+Telegram: [@pron1ndi](https://t.me/pron1ndi) · Email: pronind757@gmail.com
