@@ -15,7 +15,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
-**Go:** [net/http / Gin], REST API, goroutines и каналы, [testing], [pgx / database/sql]  
 **C:** Make, Check (unit-тесты), gcov/lcov (покрытие), Valgrind, clang-format
 
 ### 📂 Проекты
@@ -30,7 +29,7 @@
 | [**simple_bash_utils**](https://github.com/pron1nd/simple_bash_utils) | Утилиты `cat` и `grep` с поддержкой флагов, сравнение с оригиналом | C11, Bash, Make |
 
 ### 🏆 Хакатоны
-- **«Креаторы и Кодеры»: победа.** Цифровое решение на базе ИИ для Дома творчества «Переделкино». [https://green-hill-d177.pronind757.workers.dev/] · [Разработчик]
+- **«Креаторы и Кодеры»: победа.** Цифровое решение на базе ИИ для Дома творчества «Переделкино». https://green-hill-d177.pronind757.workers.dev/ · Разработчик
 - **МТС True Tech Hack 2026**: участие, прототип GPThub на базе ИИ для платформы MWS GPT.
 
 ### 🎯 Сейчас
