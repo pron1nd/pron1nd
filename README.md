@@ -25,9 +25,9 @@
 | Проект | Что это | Стек |
 |---|---|---|
 | [**s21_decimal**](https://github.com/pron1nd/s21_decimal.git) | 128-битный десятичный тип с фиксированной точкой: арифметика, сравнение, конвертация, банковское округление | C11, Check, gcov |
-| [**s21_matrix**](https://github.com/ВАШ_НИК/s21_matrix) | Библиотека для работы с матрицами: умножение, транспонирование, определитель, обратная матрица | C11, Check, gcov |
-| [**s21_string**](https://github.com/ВАШ_НИК/s21_string) | Своя реализация `string.h` и `sprintf` | C11, Check, gcov |
-| [**simple_bash_utils**](https://github.com/ВАШ_НИК/simple_bash_utils) | Утилиты `cat` и `grep` с поддержкой флагов, сравнение с оригиналом | C11, Bash, Make |
+| [**s21_matrix**](https://github.com/pron1nd/s21_matrix) | Библиотека для работы с матрицами: умножение, транспонирование, определитель, обратная матрица | C11, Check, gcov |
+| [**s21_string**](https://github.com/pron1nd/s21_string) | Своя реализация `string.h` и `sprintf` | C11, Check, gcov |
+| [**simple_bash_utils**](https://github.com/pron1nd/simple_bash_utils) | Утилиты `cat` и `grep` с поддержкой флагов, сравнение с оригиналом | C11, Bash, Make |
 
 ### 🏆 Хакатоны
 - **«Креаторы и Кодеры»: победа.** Цифровое решение на базе ИИ для Дома творчества «Переделкино». [Ссылка на репозиторий или демо] · [ваша роль и стек]
